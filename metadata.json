@@ -1,0 +1,6 @@
+{
+  "name": "L'ÉLÉGANCE",
+  "description": "Luxury fashion digital flagship store carrying high-fashion ready-to-wear couture apparel and elegant minimalist accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
